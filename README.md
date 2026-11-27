@@ -199,23 +199,51 @@ IntelliRoute/
 
 ### Method 1: Using the Startup Script (Recommended)
 
-Double-click `start.bat` to launch both the frontend and backend servers automatically.
+Double-click `start.bat`(in windows) and `start.sh`(in Linux/Mac) to launch both the frontend and backend servers automatically.
 
 ### Method 2: Manual Startup
 
+### 1. Create and Activate a Virtual Environment
+
+**Windows (PowerShell / CMD):**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**macOS / Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install flask==3.0.0 flask-cors==4.0.0
+```
+
+---
+
+## Running the Application
+
 **Terminal 1 - Backend:**
 ```bash
+# Ensure your virtual environment is activated
 cd backend
 python app.py
 ```
 
 **Terminal 2 - Frontend:**
 ```bash
+# Activate virtual environment if needed
 cd frontend
 python server.py
 ```
 
-### Access the Application
+---
+
+## Access the Application
 
 - **Frontend**: http://localhost:8081
 - **Backend API**: http://localhost:5000
